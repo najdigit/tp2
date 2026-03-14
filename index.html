@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Formulaire d'inscription</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Formulaire d'inscription</h2>
+
+<form>
+
+<fieldset>
+<legend>Informations personnelles</legend>
+
+<label>Nom :</label>
+<input type="text" name="nom" required autocomplete="family-name">
+
+<label>Prénom :</label>
+<input type="text" name="prenom" required autocomplete="given-name">
+
+<label>Email :</label>
+<input type="email" name="email" required autocomplete="email">
+
+<label>Téléphone :</label>
+<input type="tel" name="telephone"
+pattern="[0-9]{10}"
+placeholder="0612345678"
+required>
+
+<label>Date de naissance :</label>
+<input type="date" name="naissance"
+max="2007-01-01"
+required>
+
+</fieldset>
+
+<fieldset>
+<legend>Sécurité</legend>
+
+<label>Mot de passe :</label>
+<input type="password"
+pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+title="8 caractères minimum, 1 majuscule et 1 chiffre"
+required>
+
+<label>Confirmer mot de passe :</label>
+<input type="password" required>
+
+</fieldset>
+
+<fieldset>
+<legend>Informations supplémentaires</legend>
+
+<label>Pays :</label>
+<input list="pays">
+
+<datalist id="pays">
+<option value="Maroc">
+<option value="France">
+<option value="Canada">
+<option value="Belgique">
+</datalist>
+
+<label>Genre :</label>
+
+<input type="radio" name="genre" value="homme"> Homme
+<input type="radio" name="genre" value="femme"> Femme
+
+<br><br>
+
+<label>Centres d'intérêt :</label><br>
+
+<input type="checkbox"> Sport
+<input type="checkbox"> Informatique
+<input type="checkbox"> Musique
+<input type="checkbox"> Voyage
+
+<br><br>
+
+<label>Biographie :</label><br>
+<textarea maxlength="200" placeholder="200 caractères max"></textarea>
+
+<br><br>
+
+<label>Photo de profil :</label>
+<input type="file">
+
+</fieldset>
+
+<br>
+
+<label>
+<input type="checkbox" required>
+J'accepte les conditions générales
+</label>
+
+<br><br>
+
+<button type="submit">S'inscrire</button>
+
+</form>
+
+</body>
+</html>
